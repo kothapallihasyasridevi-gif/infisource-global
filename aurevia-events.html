@@ -67,7 +67,7 @@ h2{font:400 clamp(34px,5.4vw,68px)/1.08 Cardo,Georgia,serif;margin:0 0 22px;lett
 .rv.in{clip-path:inset(-10% 0 -10% 0);transform:none}
 html:not(.js) .rv{clip-path:none;transform:none}
 /* about */
-.ab{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.ab{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
 .ab p{margin:0 0 18px}
 .vm{display:grid;gap:0;border:1px solid var(--gold)}
 .vm div{padding:34px;background:var(--navy);color:var(--gl)}.vm div+div{background:var(--card);color:var(--ink);border-top:1px solid var(--gold)}
@@ -209,7 +209,7 @@ function sc(){var d=document.documentElement,t=d.scrollHeight-innerHeight;bar.st
 var r=tl.getBoundingClientRect(),p=(innerHeight*.6-r.top)/r.height;p=Math.max(0,Math.min(1,p));tl.style.setProperty('--p',p);
 var line=innerHeight*.6;st.forEach(function(e){e.classList.toggle('lit',e.getBoundingClientRect().top<line)})}
 addEventListener('scroll',sc,{passive:true});addEventListener('resize',sc);sc();
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.2});$('.rv').forEach(function(e){io.observe(e)});
+function rvchk(){var lim=innerHeight*0.88;[].slice.call(document.querySelectorAll('.rv')).forEach(function(e){if(e.getBoundingClientRect().top<lim){e.classList.add('in')}})}addEventListener('scroll',rvchk,{passive:true});addEventListener('resize',rvchk);addEventListener('load',rvchk);setTimeout(rvchk,120);rvchk();
 var pn=$('.pn');function open(p){pn.forEach(function(x){var on=x===p;x.classList.toggle('on',on);x.firstChild.setAttribute('aria-expanded',on)})}
 pn.forEach(function(p){p.addEventListener('mouseenter',function(){if(innerWidth>900)open(p)});p.firstChild.addEventListener('click',function(){open(p)});p.firstChild.addEventListener('focus',function(){open(p)})});
 var hero=document.querySelector('.hero');hero.addEventListener('pointermove',function(e){var b=hero.getBoundingClientRect();hero.style.setProperty('--mx',(e.clientX-b.left)+'px');hero.style.setProperty('--my',(e.clientY-b.top)+'px')});
