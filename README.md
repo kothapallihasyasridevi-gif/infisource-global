@@ -25,3 +25,5 @@ The InfiSource Corporation Private Limited website - a static multi-page site wi
 ## Hosting
 
 Published with GitHub Pages from the `main` branch.
+
+<!-- build trigger 2026-12-05T13:33:28Z -->
