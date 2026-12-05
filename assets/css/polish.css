@@ -154,37 +154,3 @@ html[data-theme="dark"] .theme-btn .i-moon{display:block;}
 @media(max-width:540px){.brand{font-size:17px;}.brand img{width:34px;height:34px;flex:0 0 34px;}}
 @media(max-width:480px){.brand{font-size:16px;max-width:56%;}}
 @media(max-width:390px){.brand{font-size:15px;max-width:58%;}.brand img{width:30px;height:30px;flex:0 0 30px;}}
-
-/* ---------- AUREVIA EVENTS menu tab: navy + gold, matching the division page ---------- */
-nav.links a.nav-aurevia{
-  background:#0B1530;
-  color:#E6CF98;
-  border:1px solid #C9A961;
-  padding:6px 14px;
-  border-radius:999px;
-  letter-spacing:.03em;
-}
-nav.links a.nav-aurevia::after{display:none;}
-nav.links a.nav-aurevia:hover,
-nav.links a.nav-aurevia:focus-visible{
-  background:#16244A;
-  color:#F3E3B8;
-  border-color:#E6CF98;
-}
-.drawer nav a.nav-aurevia{
-  background:#0B1530;
-  color:#E6CF98;
-  border-color:#C9A961;
-}
-.drawer nav a.nav-aurevia::after{border-color:#C9A961;}
-.drawer nav a.nav-aurevia:hover{
-  background:#16244A;
-  border-color:#E6CF98;
-  color:#F3E3B8;
-}
-[data-theme="dark"] nav.links a.nav-aurevia,
-[data-theme="dark"] .drawer nav a.nav-aurevia{
-  background:#16244A;
-  border-color:#C9A961;
-  color:#E6CF98;
-}
