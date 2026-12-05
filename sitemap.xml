@@ -5,4 +5,9 @@
   <url><loc>https://infisource.in/vendor.html</loc><priority>0.8</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://infisource.in/about.html</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
   <url><loc>https://infisource.in/contact.html</loc><priority>0.7</priority><changefreq>monthly</changefreq></url>
+  <url>
+    <loc>https://infisource.in/aurevia-events.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
 </urlset>
